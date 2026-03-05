@@ -1,0 +1,7 @@
+{
+  "name": "Gemini Live Voice AI",
+  "description": "A professional real-time voice conversation AI using the Gemini Live API. Speak to the AI and it will talk back to you.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
